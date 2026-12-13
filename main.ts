@@ -175,3 +175,17 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// ============================================================
+// Dawnlight Angler — entry best-fishing-game-20261213-1200
+// ------------------------------------------------------------
+// Game memancing teks di terminal: lempar umpan (cast) ke
+// spot pilihan, tunggu ikan menyambar (strike) pada momen
+// yang tepat, lalu gulung senar (reel) dengan menjaga
+// ketegangan agar ikan tidak lepas. Setiap tangkapan dicatat
+// di logbook, dan hasil jualannya dipakai di shop untuk
+// membeli umpan, joran, dan senar yang lebih kuat.
+// Cara menjalankan: node main.ts
+// ============================================================
+export const ENTRY_TITLE = "Dawnlight Angler";
+// Akhir blok penutup Dawnlight Angler — selamat memancing!
