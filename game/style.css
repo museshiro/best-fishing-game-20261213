@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10182b; min-height: 100%; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(120% 90% at 50% 0%, #23365e 0%, #10182b 62%, #0a0f1e 100%);
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+canvas#lake {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; cursor: pointer; touch-action: none;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,150,.18);
+  background: #f7c98b;
+}
+#fallback {
+  color: #93a5c9; font-size: 13px; text-align: center; margin: 10px 4px 2px;
+  letter-spacing: .02em;
+}
+@media (max-width: 640px) { #stage { padding: 0; } canvas#lake { border-radius: 0; } }
